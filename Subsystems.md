@@ -1,1 +1,1 @@
-A subsystem is a modular component of robot functionality. Often, __but not always__, subsystems correspond to parts of robot hardware, such as the drive train, or a gatherer.
+A subsystem is a modular component of robot functionality. Often, __but not always__, subsystems correspond to parts of robot hardware, such as the drive train, or a gatherer. However, we also have software-only subsystems such as `Odometry`, which don't correspond to any specific part of the robot, but that still represent a specific part of the robot's internal functionality.
