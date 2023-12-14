@@ -1,0 +1,1 @@
+To ssh into the RoboRIO, `ssh admin@10.8.1.2`.
