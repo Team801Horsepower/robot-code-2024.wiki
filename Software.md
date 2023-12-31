@@ -9,6 +9,7 @@ This year's robot code is written in Python, meaning that it is deployed to the 
 - GitHub account
 - Text editor (If you don't have one, Team 801 recommends [Visual Studio Code](https://code.visualstudio.com/). If you're feeling particularly adventurous, try [Helix](https://helix-editor.com/)).
 - General command line usage abilities (basic)
+
 Not having any of these things will *most likely* hinder your ability to contribute to the team's code.
 
 
