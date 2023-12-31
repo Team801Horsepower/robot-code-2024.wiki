@@ -17,7 +17,7 @@ Not having any of these things will *most likely* hinder your ability to contrib
 1. Install Poetry
 	- Poetry is a virtual environment manager that Team 801 uses for its project packaging. It makes dependency management simpler for our developers. 
 	- Install Poetry with your package manager of choice, or follow their [online instructions](https://python-poetry.org/docs/#installing-with-the-official-installer)
-2. Clone the GIt repository
+2. Clone the Git repository
 	- Our team uses a version control system called Git to manage changes to our codebase. Git is an industry standard for version management, so it is in your best interest to learn its use. Contributing to the team's code will be fairly difficult without a basic working knowledge of Git. 
 	- GitHub is a repository hosting service, with no relation to the version management software called Git. 
 	- Authenticate GitHub in your Git installation: [Instructions](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github#authenticating-with-the-command-line )
