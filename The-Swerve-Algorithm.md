@@ -23,4 +23,6 @@ The desired velocity of each swerve contributed to by the linear component of th
 
 The angular component creates rotational motion of the robot, overall not contributing to linear motion.
 
+<img width="623" alt="Swerve rotation diagram" src="https://github.com/Team801Horsepower/robot-code-2024/assets/79615262/1d5bcc49-54bb-490a-aa58-534700b51e5a">
+
 This page has not yet been completed.
